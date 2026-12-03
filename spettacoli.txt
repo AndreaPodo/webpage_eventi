@@ -290,21 +290,21 @@ Giorno;Titolo;Teatro;Link;Prezzo;Categoria
 30-01-2027;Educazione sentimentale;Teatro Celebrazioni;https://teatrocelebrazioni.it/stagione-26-27-giuseppe-fiorello-29-31-gennaio-2027/;;prosa
 30-01-2027;Donne da buttare;Teatro Dehon;https://teatrodehon.it/index.php/component/content/article/rosalia-porcaro?catid=29:humour;;comicità
 30-01-2027;Arrivano i Dunque;Teatro Duse;https://teatroduse.it/spettacoli/alessandro-bergonzoni-arrivano-i-dunque-2027-teatro-duse/;;prosa
-30-01-2027;Shen Yun;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-shen-yun-30-31-gennaio-2027/;79.20;danza
+30-01-2027;Shen Yun;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-shen-yun-30-31-gennaio-2027/;;danza
 30-01-2027;GIROTONDO;Teatro Testoni Ragazzi;https://www.culturabologna.it/lang/it/events/girotondo-30-31gen2027;;teatro ragazzi
 31-01-2027;Poga;Auditorium Manzoni;https://www.tcbo.it/evento/concerto/poga-2027/;;concerto
 31-01-2027;Woyzeck-uno studio;Teatro Arena del Sole;https://www.culturabologna.it/lang/it/events/woyzeck-uno-studio;;prosa
 31-01-2027;Educazione sentimentale;Teatro Celebrazioni;https://teatrocelebrazioni.it/stagione-26-27-giuseppe-fiorello-29-31-gennaio-2027/;;prosa
 31-01-2027;Arrivano i Dunque;Teatro Duse;https://teatroduse.it/spettacoli/alessandro-bergonzoni-arrivano-i-dunque-2027-teatro-duse/;;prosa
-31-01-2027;Shen Yun;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-shen-yun-30-31-gennaio-2027/;79.20;danza
+31-01-2027;Shen Yun;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-shen-yun-30-31-gennaio-2027/;;danza
 31-01-2027;Bù Una divertente storia di paura;Teatro Testoni Ragazzi;https://www.culturabologna.it/lang/it/events/bu-una-divertente-storia-di-paura-31gen2027;;teatro ragazzi
 31-01-2027;GIROTONDO;Teatro Testoni Ragazzi;https://www.culturabologna.it/lang/it/events/girotondo-30-31gen2027;;teatro ragazzi
 01-02-2027;Il Signore degli Anelli;Teatro Duse;https://teatroduse.it/spettacoli/il-signore-degli-anelli-in-concerto/;;concerto
 01-02-2027;Una storia unica;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-26-una-storia-unica-1-febbraio-2027/;;concerto
-02-02-2027;Solo | Arturo Brachetti;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-arturo-brachetti-2-3-febbraio-2027/;37.50;spettacolo dal vivo
+02-02-2027;Solo | Arturo Brachetti;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-arturo-brachetti-2-3-febbraio-2027/;;spettacolo dal vivo
 03-02-2027;Alla scoperta di Morricone VOL.3;Teatro Celebrazioni;https://teatrocelebrazioni.it/stagione-26-27-alla-scoperta-di-morricone-3-febbraio-2027/;;concerto
 03-02-2027;Picchiamoci;Teatro Duse;https://teatroduse.it/spettacoli/picchiamoci-teatro-duse/;;comicità
-03-02-2027;Solo | Arturo Brachetti;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-arturo-brachetti-2-3-febbraio-2027/;37.50;spettacolo dal vivo
+03-02-2027;Solo | Arturo Brachetti;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-arturo-brachetti-2-3-febbraio-2027/;;spettacolo dal vivo
 04-02-2027;La Festa;Teatro Arena del Sole;https://www.culturabologna.it/lang/it/events/la-festa;;prosa
 04-02-2027;Ora o mai più;Teatro Dehon;https://teatrodehon.it/index.php/component/content/article/andrea-scanzi?catid=30:extra;;spettacolo dal vivo
 05-02-2027;Marshall, Turbil, Zhang;Auditorium Manzoni;https://www.tcbo.it/evento/concerto/marshall-turbil-zhang-2027/;;concerto
@@ -320,7 +320,7 @@ Giorno;Titolo;Teatro;Link;Prezzo;Categoria
 07-02-2027;La Festa;Teatro Arena del Sole;https://www.culturabologna.it/lang/it/events/la-festa;;prosa
 07-02-2027;Rapsodia d’amore;Teatro Dehon;https://teatrodehon.it/index.php/component/content/article/rapsodia-d-amore?catid=28:prosa;;prosa
 07-02-2027;Assassinio sull’Orient Express;Teatro Duse;https://teatroduse.it/spettacoli/assassinio-orient-express-ken-ludwig/;;prosa
-07-02-2027;Bare Bones Live | Bryan Adams;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-bryan-adams-7-febbraio-2027/;92;concerto
+07-02-2027;Bare Bones Live | Bryan Adams;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-bryan-adams-7-febbraio-2027/;;concerto
 07-02-2027;LA PAPPA DEL PANDA;Teatro Testoni Ragazzi;https://www.culturabologna.it/lang/it/events/la-pappa-del-panda-6-7feb2027;;teatro ragazzi
 07-02-2027;TUONO Il mio vicino gigante;Teatro Testoni Ragazzi;https://www.culturabologna.it/lang/it/events/tuono-il-mio-vicino-gigante-7feb2027;;teatro ragazzi
 08-02-2027;Julian Kainrath e Lilya Zilberstein;Auditorium Manzoni;https://www.musicainsiemebologna.it/event/julian-kainrath-e-lilya-zilberstein/;;concerto
@@ -361,27 +361,27 @@ Giorno;Titolo;Teatro;Link;Prezzo;Categoria
 17-02-2027;4:48 Psychosis;Teatro Arena del Sole;https://www.culturabologna.it/lang/it/events/4-48-psychosis-17-21feb2027;;prosa
 17-02-2027;Soul Battisti;Teatro Dehon;https://teatrodehon.it/index.php/component/content/article/omaggio-a-lucio-battisti?catid=27:musica;;concerto
 17-02-2027;Questa non è una pipa;Teatro Duse;https://teatroduse.it/spettacoli/jacopo-veneziani-questa-non-e-una-pipa-teatro-duse/;;spettacolo dal vivo
-17-02-2027;Bancàl | Virginia Raffaele;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-virginia-raffaele-17-21-febbraio-2027/;42.50;spettacolo dal vivo
+17-02-2027;Bancàl | Virginia Raffaele;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-virginia-raffaele-17-21-febbraio-2027/;;spettacolo dal vivo
 18-02-2027;4:48 Psychosis;Teatro Arena del Sole;https://www.culturabologna.it/lang/it/events/4-48-psychosis-17-21feb2027;;prosa
 18-02-2027;Suspiria 50;Teatro Dehon;https://teatrodehon.it/index.php/component/content/article/suspiria-50?catid=29:humour;;spettacolo dal vivo
 18-02-2027;Il genio italiano;Teatro Duse;https://teatroduse.it/spettacoli/il-genio-italiano-aldo-cazzullo/;;spettacolo dal vivo
-18-02-2027;Bancàl | Virginia Raffaele;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-virginia-raffaele-17-21-febbraio-2027/;42.50;spettacolo dal vivo
+18-02-2027;Bancàl | Virginia Raffaele;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-virginia-raffaele-17-21-febbraio-2027/;;spettacolo dal vivo
 19-02-2027;4:48 Psychosis;Teatro Arena del Sole;https://www.culturabologna.it/lang/it/events/4-48-psychosis-17-21feb2027;;prosa
 19-02-2027;Un amore di peso;Teatro Dehon;https://teatrodehon.it/index.php/component/content/article/un-amore-di-peso?catid=28:prosa;;prosa
 19-02-2027;Rumori fuori scena;Teatro Duse;https://teatroduse.it/spettacoli/rumori-fuori-scena-compagnia-attori-e-tecnici/;;prosa
-19-02-2027;Bancàl | Virginia Raffaele;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-virginia-raffaele-17-21-febbraio-2027/;42.50;spettacolo dal vivo
+19-02-2027;Bancàl | Virginia Raffaele;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-virginia-raffaele-17-21-febbraio-2027/;;spettacolo dal vivo
 20-02-2027;4:48 Psychosis;Teatro Arena del Sole;https://www.culturabologna.it/lang/it/events/4-48-psychosis-17-21feb2027;;prosa
 20-02-2027;Arrivato a questo punto;Teatro Celebrazioni;https://teatrocelebrazioni.it/stagione-26-27-gioele-dix-20-febbraio-2027/;;comicità
 20-02-2027;Un amore di peso;Teatro Dehon;https://teatrodehon.it/index.php/component/content/article/un-amore-di-peso?catid=28:prosa;;prosa
 20-02-2027;Rumori fuori scena;Teatro Duse;https://teatroduse.it/spettacoli/rumori-fuori-scena-compagnia-attori-e-tecnici/;;prosa
-20-02-2027;Bancàl | Virginia Raffaele;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-virginia-raffaele-17-21-febbraio-2027/;42.50;spettacolo dal vivo
+20-02-2027;Bancàl | Virginia Raffaele;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-virginia-raffaele-17-21-febbraio-2027/;;spettacolo dal vivo
 20-02-2027;I colori dell’acqua;Teatro Testoni Ragazzi;https://www.culturabologna.it/lang/it/events/i-colori-dell-acqua-20-21feb2027;;teatro ragazzi
 21-02-2027;Lavrenčič, Ferretti Incerti;Auditorium Manzoni;https://www.tcbo.it/evento/concerto/lavrencic-incerti-2027/;;concerto
 21-02-2027;4:48 Psychosis;Teatro Arena del Sole;https://www.culturabologna.it/lang/it/events/4-48-psychosis-17-21feb2027;;prosa
 21-02-2027;Arriva Lucilla;Teatro Celebrazioni;https://teatrocelebrazioni.it/stagione-26-27-lucilla-21-febbraio-2027/;;musical
 21-02-2027;Un amore di peso;Teatro Dehon;https://teatrodehon.it/index.php/component/content/article/un-amore-di-peso?catid=28:prosa;;prosa
 21-02-2027;Rumori fuori scena;Teatro Duse;https://teatroduse.it/spettacoli/rumori-fuori-scena-compagnia-attori-e-tecnici/;;prosa
-21-02-2027;Bancàl | Virginia Raffaele;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-virginia-raffaele-17-21-febbraio-2027/;42.50;spettacolo dal vivo
+21-02-2027;Bancàl | Virginia Raffaele;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-virginia-raffaele-17-21-febbraio-2027/;;spettacolo dal vivo
 21-02-2027;Grammatica della fantasia Il museo degli errori;Teatro Testoni Ragazzi;https://www.culturabologna.it/lang/it/events/grammatica-della-fantasia-il-museo-degli-errori;;teatro ragazzi
 21-02-2027;I colori dell’acqua;Teatro Testoni Ragazzi;https://www.culturabologna.it/lang/it/events/i-colori-dell-acqua-20-21feb2027;;teatro ragazzi
 22-02-2027;Arcadi Volodos;Auditorium Manzoni;https://www.musicainsiemebologna.it/event/arcadi-volodos-6/;;concerto
@@ -410,7 +410,7 @@ Giorno;Titolo;Teatro;Link;Prezzo;Categoria
 28-02-2027;Autodifesa di Caino;Teatro Arena del Sole;https://www.culturabologna.it/lang/it/events/autodifesa-di-caino;;prosa
 28-02-2027;I pianti e i lamenti dei pesci fossili;Teatro delle Moline;https://www.culturabologna.it/lang/it/events/i-pianti-e-i-lamenti-dei-pesci-fossili;;prosa
 28-02-2027;Win for Life;Teatro Duse;https://teatroduse.it/spettacoli/oblivion-musical-2027-teatro-duse/;;musical
-28-02-2027;Novella Bella | Nino Frassica;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-nino-frassica-28-febbraio-2027/;35;comicità
+28-02-2027;Novella Bella | Nino Frassica;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-nino-frassica-28-febbraio-2027/;;comicità
 28-02-2027;C’era 2 volte 1 cuore;Teatro Testoni Ragazzi;https://www.culturabologna.it/lang/it/events/c-era-2-volte-1-cuore-28feb2027;;teatro ragazzi
 28-02-2027;La finestra di Mandela;Teatro Testoni Ragazzi;https://www.culturabologna.it/lang/it/events/la-finestra-di-mandela27-28feb2027;;teatro ragazzi
 01-03-2027;Ensemble Colloredo, Arsenii Moon;Auditorium Manzoni;https://www.musicainsiemebologna.it/event/ensemble-colloredo-arsenii-moon/;;concerto
