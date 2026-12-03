@@ -115,7 +115,7 @@ Giorno;Titolo;Teatro;Link;Prezzo;Categoria
 11-12-2026;Angius, Grazia;Auditorium Manzoni;https://www.tcbo.it/evento/concerto/angius-grazia-2026/;;concerto
 11-12-2026;Cenerentola. L'arte, la scienza e la conoscenza;Teatro Arena del Sole;https://www.culturabologna.it/lang/it/events/cenerentola-l-arte-la-scienza-e-la-conoscenza;;teatro ragazzi
 11-12-2026;Buongiorno, Ministro!;Teatro Celebrazioni;https://teatrocelebrazioni.it/stagione-26-27-buongiorno-ministro-11-12-dicembre-2026/;;prosa
-11-12-2026;MASSIMO BUBOLA & OF NEW TROLLS;Teatro Dehon;https://www.teatrodehon.it/index.php/component/content/article/massimo-bubola-of-new-trolls?catid=27:musica;30;concerto
+11-12-2026;MASSIMO BUBOLA & OF NEW TROLLS;Teatro Dehon;https://www.teatrodehon.it/index.php/component/content/article/massimo-bubola-of-new-trolls?catid=27:musica;30;da verificare - data discordante
 11-12-2026;Madre per sempre;Teatro Duse;https://teatroduse.it/spettacoli/madre-per-sempre-marta-barcelo/;23;prosa
 11-12-2026;Enrico Brignano | Bello di mamma!;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-enrico-brignano-11-13-dicembre-2026/;59;comicità
 12-12-2026;Cenerentola. L'arte, la scienza e la conoscenza;Teatro Arena del Sole;https://www.culturabologna.it/lang/it/events/cenerentola-l-arte-la-scienza-e-la-conoscenza;;teatro ragazzi
@@ -150,14 +150,14 @@ Giorno;Titolo;Teatro;Link;Prezzo;Categoria
 19-12-2026;Storie e segreti dell’Arena del Sole;Teatro Arena del Sole;https://www.culturabologna.it/lang/it/events/storie-e-segreti-dell-arena-del-sole-2026;10;visita guidata
 19-12-2026;Taci, anzi parla. Diario di una femminista 1972-1977;Teatro Arena del Sole;https://www.culturabologna.it/lang/it/events/taci-anzi-parla-diario-di-una-femminista-1972-1977;;prosa
 19-12-2026;Fratello Sole, Sorella Luna;Teatro Celebrazioni;https://teatrocelebrazioni.it/stagione-26-27-fratello-sole-sorella-luna-18-20-dicembre-2026/;;prosa
-19-12-2026;THE FULL MONTY;Teatro Dehon;https://www.teatrodehon.it/index.php/component/content/article/the-full-monty?catid=27;28;musical
+19-12-2026;THE FULL MONTY;Teatro Dehon;https://www.teatrodehon.it/index.php/component/content/article/the-full-monty?catid=27;28;da verificare - programmi ufficiali discordanti
 19-12-2026;A Christmas Carol | Il Musical;Teatro Duse;https://teatroduse.it/spettacoli/a-christmas-carol/;34.50;musical
 19-12-2026;Il Re Leone Live in Concert;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-il-re-leone-live-in-concert-18-20-12-2026/;35;concerto
 19-12-2026;Soluzioni nascoste;Teatro Testoni Ragazzi;https://www.culturabologna.it/lang/it/events/soluzioni-nascoste;;teatro ragazzi
 20-12-2026;Concerto di Natale;Auditorium Manzoni;https://www.tcbo.it/evento/accademia/domenica-in-musica-concerto-di-natale-2026/;0;concerto
 20-12-2026;Taci, anzi parla. Diario di una femminista 1972-1977;Teatro Arena del Sole;https://www.culturabologna.it/lang/it/events/taci-anzi-parla-diario-di-una-femminista-1972-1977;;prosa
 20-12-2026;Fratello Sole, Sorella Luna;Teatro Celebrazioni;https://teatrocelebrazioni.it/stagione-26-27-fratello-sole-sorella-luna-18-20-dicembre-2026/;;prosa
-20-12-2026;THE FULL MONTY;Teatro Dehon;https://www.teatrodehon.it/index.php/component/content/article/the-full-monty?catid=27;28;musical
+20-12-2026;THE FULL MONTY;Teatro Dehon;https://www.teatrodehon.it/index.php/component/content/article/the-full-monty?catid=27;28;da verificare - programmi ufficiali discordanti
 20-12-2026;A Christmas Carol | Il Musical;Teatro Duse;https://teatroduse.it/spettacoli/a-christmas-carol/;34.50;musical
 20-12-2026;Il Re Leone Live in Concert;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-il-re-leone-live-in-concert-18-20-12-2026/;35;concerto
 20-12-2026;Ho un pezzettino in gola;Teatro Testoni Ragazzi;https://www.culturabologna.it/lang/it/events/ho-un-pezzettino-in-gola;;teatro ragazzi
