@@ -215,18 +215,17 @@ Giorno;Titolo;Teatro;Link;Prezzo;Categoria
 10-01-2027;UN CAMION ROSSO DEI POMPIERI;Teatro Testoni Ragazzi;https://www.culturabologna.it/lang/it/events/un-camion-rosso-dei-pompieri-2026-27;;teatro ragazzi
 11-01-2027;Perfetta;Teatro Celebrazioni;https://teatrocelebrazioni.it/stagione-26-27-geppi-cucciari-11-gennaio-2027/;;comicità
 11-01-2027;Il Badante;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-il-badante-11-gennaio-2027/;;comicità
-12-01-2027;Il viale del tramonto;Teatro Duse;https://teatroduse.it/spettacoli/il-viale-del-tramonto-muta-imago-teatro-duse/;;prosa
+12-01-2027;Il viale del tramonto;Teatro Duse;https://teatroduse.it/spettacoli/il-viale-del-tramonto-muta-imago-teatro-duse/;23;prosa
 12-01-2027;Din Don Down;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-din-don-down-12-14-gennaio-2027/;;comicità
-13-01-2027;La playlist più bella del mondo;Teatro Dehon;https://teatrodehon.it/index.php/component/content/article/riccardo-rossi-e-leonardo-colombati?catid=29:humour;26;spettacolo dal vivo
-13-01-2027;RICCARDO ROSSI E LEONARDO COLOMBATI;Teatro Dehon;https://www.teatrodehon.it/index.php/component/content/article/riccardo-rossi-e-leonardo-colombati?catid=29:humour;26;comicità
-13-01-2027;Emozioni;Teatro Duse;https://teatroduse.it/spettacoli/emozioni-gianmarco-carroccia-teatro-duse/;;concerto
+13-01-2027;RICCARDO ROSSI E LEONARDO COLOMBATI;Teatro Dehon;https://www.teatrodehon.it/index.php/component/content/article/riccardo-rossi-e-leonardo-colombati?catid=29:humour;26;spettacolo dal vivo
+13-01-2027;Emozioni;Teatro Duse;https://teatroduse.it/spettacoli/emozioni-gianmarco-carroccia-teatro-duse/;35;concerto
 13-01-2027;Din Don Down;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-din-don-down-12-14-gennaio-2027/;;comicità
 14-01-2027;O Violoncelo Latinoamericano;Auditorium Manzoni;https://www.tcbo.it/evento/speciale/jaques-morelenbaum-2027/;;concerto
 14-01-2027;Di madre in figlia;Teatro Arena del Sole;https://www.culturabologna.it/lang/it/events/di-madre-in-figlia;;prosa
 14-01-2027;Tu sei la foresta;Teatro Celebrazioni;https://www.culturabologna.it/lang/it/events/tu-sei-la-foresta-un-viaggio-iniziatico-tra-visibile-e-invisibile;27;prosa
 14-01-2027;In buona fede;Teatro Dehon;https://www.teatrodehon.it/index.php/component/content/article/tiziano-la-bella?catid=29:humour;20;spettacolo dal vivo
 14-01-2027;QUI;Teatro delle Moline;https://www.culturabologna.it/lang/it/events/qui14-17gen2027;;prosa
-14-01-2027;Una razza in estinzione;Teatro Duse;https://teatroduse.it/spettacoli/tributo-giorgio-gaber/;;spettacolo dal vivo
+14-01-2027;Una razza in estinzione;Teatro Duse;https://teatroduse.it/spettacoli/tributo-giorgio-gaber/;25;concerto
 14-01-2027;Din Don Down;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-din-don-down-12-14-gennaio-2027/;;comicità
 15-01-2027;Di madre in figlia;Teatro Arena del Sole;https://www.culturabologna.it/lang/it/events/di-madre-in-figlia;;prosa
 15-01-2027;La moglie fantasma;Teatro Celebrazioni;https://teatrocelebrazioni.it/stagione-26-27-la-moglie-fantasma-15-16-gennaio-2027/;;prosa
@@ -234,8 +233,7 @@ Giorno;Titolo;Teatro;Link;Prezzo;Categoria
 15-01-2027;QUI;Teatro delle Moline;https://www.culturabologna.it/lang/it/events/qui14-17gen2027;;prosa
 15-01-2027;Gli innamorati;Teatro Duse;https://teatroduse.it/spettacoli/gli-innamorati-goldoni-roberto-valerio/;;prosa
 15-01-2027;Michele Bravi | Commedia Musicale Tour;Teatro EuropAuditorium;https://teatroeuropa.it/stagione-26-27-michele-bravi-15-gennaio-2027/;;musical
-15-01-2027;Ultimo round;Teatro Testoni Ragazzi;https://www.culturabologna.it/lang/it/events/ultimo-round-storia-del-pugile-sinti-johann-rukelie;;prosa
-15-01-2027;Ultimo round. Storia del pugile sinti Johann ‘Rukelie’;Teatro Testoni Ragazzi;https://www.culturabologna.it/lang/it/events/ultimo-round-storia-del-pugile-sinti-johann-rukelie;;teatro ragazzi
+15-01-2027;Ultimo round;Teatro Testoni Ragazzi;https://www.culturabologna.it/lang/it/events/ultimo-round-storia-del-pugile-sinti-johann-rukelie;;teatro ragazzi
 16-01-2027;Di madre in figlia;Teatro Arena del Sole;https://www.culturabologna.it/lang/it/events/di-madre-in-figlia;;prosa
 16-01-2027;La moglie fantasma;Teatro Celebrazioni;https://teatrocelebrazioni.it/stagione-26-27-la-moglie-fantasma-15-16-gennaio-2027/;;prosa
 16-01-2027;A NOI GLI OCCHI POR FAVOR;Teatro Dehon;https://www.teatrodehon.it/index.php/component/content/article/francesca-reggiani-e-chiara-becchimanzi?catid=29:humour;20;comicità
